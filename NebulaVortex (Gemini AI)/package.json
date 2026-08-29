@@ -1,0 +1,21 @@
+{
+  "name": "nebulavortex-pterodactyl-theme",
+  "version": "1.0.0",
+  "description": "Original Cyberpunk-Minimalist Dark Theme for Pterodactyl Panel",
+  "main": "resources/scripts/CustomThemeApp.tsx",
+  "scripts": {
+    "build": "echo 'Theme resources dynamic injector initialized'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/USERNAME/nebulavortex-pterodactyl.git"
+  },
+  "keywords": [
+    "pterodactyl",
+    "theme",
+    "nebulavortex",
+    "ui"
+  ],
+  "author": "NebulaVortex Team",
+  "license": "MIT"
+}

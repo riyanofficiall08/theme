@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root {
+  --nv-bg-main: #0b0e14;
+  --nv-bg-card: rgba(18, 24, 38, 0.75);
+  --nv-border: rgba(255, 255, 255, 0.08);
+  --nv-border-glow: rgba(124, 58, 237, 0.4);
+  --nv-accent-primary: #7c3aed;
+  --nv-accent-secondary: #06b6d4;
+  --nv-text-main: #f3f4f6;
+  --nv-text-muted: #9ca3af;
+}
+
+body {
+  background-color: var(--nv-bg-main) !important;
+  color: var(--nv-text-main) !important;
+  font-family: 'Inter', sans-serif !important;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(124, 58, 237, 0.12) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(6, 182, 212, 0.08) 0px, transparent 50%);
+  background-attachment: fixed;
+}
+
+/* Glassmorphism Cards */
+.bg-gray-700, .bg-gray-800, .bg-gray-900, .css-11v00s, div[class*="Card-"] {
+  background: var(--nv-bg-card) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid var(--nv-border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+div[class*="Card-"]:hover {
+  border-color: var(--nv-border-glow) !important;
+  box-shadow: 0 0 15px rgba(124, 58, 237, 0.2) !important;
+  transform: translateY(-2px);
+}
+
+/* Navbar & Navigation */
+nav, header {
+  background: rgba(11, 14, 20, 0.85) !important;
+  backdrop-filter: blur(16px) !important;
+  border-bottom: 1px solid var(--nv-border) !important;
+}
+
+/* Primary Buttons */
+button.bg-blue-600, button.bg-primary-500, .button-primary {
+  background: linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%) !important;
+  border: none !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 14px 0 rgba(124, 58, 237, 0.39) !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+button.bg-blue-600:hover, button.bg-primary-500:hover {
+  background: linear-gradient(135deg, #6d28d9 0%, #3b0764 100%) !important;
+  box-shadow: 0 6px 20px 0 rgba(124, 58, 237, 0.6) !important;
+  transform: scale(1.02);
+}
+
+/* Inputs & Form Elements */
+input, textarea, select {
+  background: rgba(15, 23, 42, 0.6) !important;
+  border: 1px solid var(--nv-border) !important;
+  color: var(--nv-text-main) !important;
+  border-radius: 8px !important;
+  transition: border-color 0.2s ease !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--nv-accent-secondary) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.25) !important;
+}
+
+/* Console Container */
+.console-container, div[class*="Terminal"] {
+  font-family: 'JetBrains Mono', monospace !important;
+  background: #05070a !important;
+  border: 1px solid rgba(6, 182, 212, 0.3) !important;
+  border-radius: 10px !important;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--nv-bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nv-accent-primary);
+}
