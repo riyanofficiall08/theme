@@ -10,8 +10,7 @@ COLOR_YELLOW="\033[33m"
 
 PANEL_DIR="/var/www/pterodactyl"
 BACKUP_DIR="/var/www/pterodactyl_backup_$(date +%Y%m%d_%H%M%S)"
-REPO_RAW_URL="https://raw.githubusercontent.com/USERNAME/nebulavortex-pterodactyl/main"
-
+REPO_RAW_URL="https://raw.githubusercontent.com/riyanofficiall08/theme/main/NebulaVortex%20%28Gemini%20AI%29"
 print_logo() {
     echo -e "${COLOR_CYAN}"
     echo "======================================================"
